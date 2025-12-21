@@ -1,0 +1,160 @@
+// ==========================================================================
+// SOMA - Design System Variables
+// ==========================================================================
+
+// --------------------------------------------------------------------------
+// Colors
+// --------------------------------------------------------------------------
+
+// Brand Colors
+$spotify-green: #1DB954;
+$spotify-green-light: #1ed760;
+$spotify-green-dark: #169c46;
+$yandex-red: #FC3F1D;
+
+// Neutral Colors
+$black: #000000;
+$dark-900: #0f0f1a;
+$dark-800: #1a1a2e;
+$dark-700: #16213e;
+$dark-600: #282828;
+$dark-500: #3c3c50;
+$dark-400: #505070;
+
+$white: #ffffff;
+$gray-100: rgba(255, 255, 255, 0.9);
+$gray-200: rgba(255, 255, 255, 0.8);
+$gray-300: rgba(255, 255, 255, 0.6);
+$gray-400: rgba(255, 255, 255, 0.5);
+$gray-500: rgba(255, 255, 255, 0.4);
+$gray-600: rgba(255, 255, 255, 0.3);
+$gray-700: rgba(255, 255, 255, 0.2);
+$gray-800: rgba(255, 255, 255, 0.1);
+$gray-900: rgba(255, 255, 255, 0.05);
+
+// Semantic Colors
+$success: $spotify-green;
+$error: #ff6b6b;
+$warning: #ffc107;
+$info: #4dabf7;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, $spotify-green, $spotify-green-dark);
+$gradient-primary-hover: linear-gradient(135deg, $spotify-green-light, $spotify-green);
+$gradient-accent: linear-gradient(45deg, #a78601, $spotify-green);
+$gradient-dark: linear-gradient(180deg, $dark-800, $dark-700);
+$gradient-darker: linear-gradient(180deg, $dark-900, $dark-800, $dark-700);
+$gradient-card: linear-gradient(145deg, rgba($dark-500, 0.6), rgba($dark-400, 0.8));
+$gradient-card-light: linear-gradient(145deg, rgba($dark-500, 0.4), rgba($dark-400, 0.6));
+
+// --------------------------------------------------------------------------
+// Typography
+// --------------------------------------------------------------------------
+
+$font-family-base: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-mono: 'Fira Code', 'Monaco', 'Cascadia Mono', monospace;
+
+$font-size-xs: 0.75rem;    // 12px
+$font-size-sm: 0.85rem;    // 13.6px
+$font-size-base: 1rem;     // 16px
+$font-size-md: 1.1rem;     // 17.6px
+$font-size-lg: 1.25rem;    // 20px
+$font-size-xl: 1.5rem;     // 24px
+$font-size-2xl: 1.8rem;    // 28.8px
+$font-size-3xl: 2rem;      // 32px
+$font-size-4xl: 2.5rem;    // 40px
+
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.8;
+
+// --------------------------------------------------------------------------
+// Spacing
+// --------------------------------------------------------------------------
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 40px;
+$spacing-3xl: 48px;
+$spacing-4xl: 64px;
+$spacing-base: $spacing-md;
+
+// --------------------------------------------------------------------------
+// Borders & Radius
+// --------------------------------------------------------------------------
+
+$border-width: 1px;
+$border-color: $gray-800;
+$border-color-hover: $gray-700;
+$border-color-active: $spotify-green;
+
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+$radius-2xl: 20px;
+$radius-3xl: 25px;
+$radius-full: 9999px;
+
+// --------------------------------------------------------------------------
+// Shadows
+// --------------------------------------------------------------------------
+
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+$shadow-md: 0 4px 20px rgba(0, 0, 0, 0.3);
+$shadow-lg: 0 10px 50px rgba(0, 0, 0, 0.5);
+$shadow-glow-green: 0 4px 20px rgba($spotify-green, 0.4);
+$shadow-glow-green-strong: 0 6px 28px rgba($spotify-green, 0.5);
+
+// --------------------------------------------------------------------------
+// Transitions
+// --------------------------------------------------------------------------
+
+$transition-fast: 0.2s;
+$transition-normal: 0.3s;
+$transition-slow: 0.5s;
+
+$easing-default: ease;
+$easing-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+$easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+// --------------------------------------------------------------------------
+// Z-Index
+// --------------------------------------------------------------------------
+
+$z-dropdown: 100;
+$z-sticky: 200;
+$z-fixed: 300;
+$z-modal-backdrop: 400;
+$z-modal: 500;
+$z-popover: 600;
+$z-tooltip: 700;
+$z-chat: 1000;
+
+// --------------------------------------------------------------------------
+// Breakpoints
+// --------------------------------------------------------------------------
+
+$breakpoint-xs: 480px;
+$breakpoint-sm: 600px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 900px;
+$breakpoint-xl: 1200px;
+$breakpoint-2xl: 1440px;
+
+// --------------------------------------------------------------------------
+// Layout
+// --------------------------------------------------------------------------
+
+$container-max-width: 1200px;
+$navbar-height: 60px;
+$footer-height: 80px;
+

@@ -1,0 +1,291 @@
+// ==========================================================================
+// SOMA - Main Stylesheet
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// --------------------------------------------------------------------------
+// CSS Reset & Base
+// --------------------------------------------------------------------------
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-family-base;
+  line-height: $line-height-normal;
+  color: $white;
+  background-color: $dark-600;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// --------------------------------------------------------------------------
+// Page Container
+// --------------------------------------------------------------------------
+
+.page-container {
+  @include flex-column;
+  min-height: 100vh;
+  background-color: $dark-600;
+  padding-top: calc(var(--navbar-height, 64px) + 20px);
+}
+
+// --------------------------------------------------------------------------
+// Container
+// --------------------------------------------------------------------------
+
+.container {
+  flex: 1;
+  @include flex-column-center;
+  padding: $spacing-2xl $spacing-md;
+}
+
+// --------------------------------------------------------------------------
+// Content Box
+// --------------------------------------------------------------------------
+
+.content-box {
+  @include card;
+  width: 90%;
+  max-width: 800px;
+  margin: $spacing-md auto;
+  @include fade-in;
+}
+
+// --------------------------------------------------------------------------
+// Welcome Text
+// --------------------------------------------------------------------------
+
+.welcome-text {
+  color: $white;
+  font-size: $font-size-base;
+  font-weight: $font-weight-bold;
+  text-align: center;
+  margin-bottom: $spacing-md;
+  
+  h1 {
+    @include heading($font-size-3xl);
+    
+    @include md {
+      font-size: $font-size-xl;
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// Features & Steps
+// --------------------------------------------------------------------------
+
+.features-guide-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: $spacing-2xl;
+  @include fade-in(0.5s);
+  
+  @include lg {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.features-box,
+.steps-box {
+  background: linear-gradient(145deg, rgba($dark-500, 0.9), rgba($dark-400, 0.9));
+  border-radius: $radius-lg;
+  padding: $spacing-xl;
+  width: 45%;
+  min-width: 300px;
+  box-shadow: $shadow-sm;
+  transition: transform $transition-normal $easing-default;
+  
+  &:hover {
+    transform: translateY(-5px);
+  }
+  
+  h3 {
+    color: $spotify-green;
+    font-size: $font-size-2xl;
+    margin-bottom: $spacing-md;
+    text-align: center;
+  }
+  
+  ul {
+    margin: 0;
+    padding-left: $spacing-lg;
+    line-height: $line-height-relaxed;
+  }
+  
+  li {
+    color: $white;
+    font-size: $font-size-md;
+    margin-bottom: $spacing-md;
+  }
+  
+  @include lg {
+    width: 90%;
+    margin-bottom: $spacing-md;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Image Space
+// --------------------------------------------------------------------------
+
+.image-space {
+  @include flex-center;
+  max-width: 450px;
+  margin-top: $spacing-4xl;
+  border-radius: $radius-md;
+  background: rgba($black, 0.2);
+  padding: 5px;
+  @include fade-in;
+  
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: $radius-md;
+    transition: transform $transition-normal;
+    
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// Login Button (CTA)
+// --------------------------------------------------------------------------
+
+.login-button {
+  display: inline-block;
+  padding: $spacing-md $spacing-lg;
+  color: $white;
+  background: $gradient-accent;
+  border-radius: $radius-3xl;
+  margin-top: $spacing-md;
+  text-decoration: none;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  transition: transform $transition-normal;
+  margin-bottom: $spacing-4xl + $spacing-md;
+  @include fade-in;
+  
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+// --------------------------------------------------------------------------
+// Navbar Base Styles
+// --------------------------------------------------------------------------
+
+.navbar {
+  width: 100%;
+  background-color: $spotify-green;
+  padding: $spacing-base 0;
+  @include flex-between;
+  
+  a {
+    color: $white;
+    text-decoration: none;
+    margin: 0 $spacing-base;
+    font-weight: $font-weight-bold;
+    
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// Utility Classes
+// --------------------------------------------------------------------------
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: $gray-400;
+}
+
+.text-success {
+  color: $success;
+}
+
+.text-error {
+  color: $error;
+}
+
+.mt-1 { margin-top: $spacing-xs; }
+.mt-2 { margin-top: $spacing-sm; }
+.mt-3 { margin-top: $spacing-md; }
+.mt-4 { margin-top: $spacing-lg; }
+.mt-5 { margin-top: $spacing-xl; }
+
+.mb-1 { margin-bottom: $spacing-xs; }
+.mb-2 { margin-bottom: $spacing-sm; }
+.mb-3 { margin-bottom: $spacing-md; }
+.mb-4 { margin-bottom: $spacing-lg; }
+.mb-5 { margin-bottom: $spacing-xl; }
+
+.hidden {
+  display: none !important;
+}
+
+// --------------------------------------------------------------------------
+// Loader
+// --------------------------------------------------------------------------
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba($spotify-green, 0.2);
+  border-top-color: $spotify-green;
+  border-radius: $radius-full;
+  animation: spin 1s linear infinite;
+}
+
+// --------------------------------------------------------------------------
+// Status Messages
+// --------------------------------------------------------------------------
+
+.status-message {
+  padding: $spacing-md $spacing-md + $spacing-xs;
+  border-radius: $radius-lg;
+  font-weight: $font-weight-medium;
+  @include slide-up;
+  
+  &.success {
+    background: rgba($success, 0.2);
+    border: $border-width solid rgba($success, 0.4);
+    color: $success;
+  }
+  
+  &.error {
+    background: rgba($error, 0.2);
+    border: $border-width solid rgba($error, 0.4);
+    color: $error;
+  }
+  
+  &.loading {
+    background: rgba($warning, 0.2);
+    border: $border-width solid rgba($warning, 0.4);
+    color: $warning;
+  }
+}
+
+

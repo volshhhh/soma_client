@@ -1,9 +1,12 @@
+import { useTranslation } from 'react-i18next';
 import './Footer.css';
 
 function Footer() {
+  const { t } = useTranslation();
+  
   return (
     <footer className="footer">
-      <p>© 2024 Spotify Transfer App. All rights reserved.</p>
+      <p>{t('footer.copyright')}</p>
     </footer>
   );
 }

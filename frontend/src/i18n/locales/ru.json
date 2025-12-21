@@ -1,0 +1,257 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "back": "Назад",
+    "next": "Далее",
+    "submit": "Отправить",
+    "search": "Поиск",
+    "close": "Закрыть"
+  },
+  "nav": {
+    "welcome": "Приветствие",
+    "home": "Главная",
+    "statistics": "Статистика",
+    "profile": "Профиль",
+    "addPlaylist": "Добавить плейлист",
+    "premium": "Премиум",
+    "chat": "Чат",
+    "login": "Войти",
+    "logout": "Выйти",
+    "register": "Регистрация"
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "username": "Имя пользователя",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "loginWithSpotify": "Войти через Spotify",
+    "orDivider": "или",
+    "emailPlaceholder": "your@email.com",
+    "passwordPlaceholder": "Введите пароль",
+    "usernamePlaceholder": "Ваш никнейм",
+    "loginButton": "Войти",
+    "registerButton": "Зарегистрироваться",
+    "verifyEmail": "Подтвердите email",
+    "verifyEmailMessage": "Мы отправили письмо на {{email}}. Перейдите по ссылке для подтверждения.",
+    "resendVerification": "Отправить повторно",
+    "emailVerified": "Email подтверждён",
+    "invalidCredentials": "Неверный email или пароль"
+  },
+  "login": {
+    "welcomeBack": "С возвращением",
+    "signInToContinue": "Войдите, чтобы продолжить работу с Soma",
+    "continueWithEmail": "Войти через Email",
+    "backToOptions": "Назад к выбору",
+    "secureTransfer": "Безопасный перенос",
+    "noPasswordStored": "Пароли не хранятся",
+    "freeForever": "Бесплатно навсегда"
+  },
+  "register": {
+    "createAccount": "Создать аккаунт",
+    "joinSoma": "Присоединяйтесь к Soma и переносите музыку",
+    "createPassword": "Придумайте пароль",
+    "confirmPasswordPlaceholder": "Подтвердите пароль",
+    "passwordsMismatch": "Пароли не совпадают",
+    "passwordTooShort": "Пароль должен быть не менее 6 символов"
+  },
+  "home": {
+    "welcome": "Добро пожаловать в SOMA",
+    "welcome_user": "Добро пожаловать",
+    "subtitle": "Переносите плейлисты между музыкальными сервисами",
+    "features": {
+      "transfer": "Перенос плейлистов",
+      "transferDesc": "Yandex Music → Spotify за минуты",
+      "stats": "Музыкальная статистика",
+      "statsDesc": "Топ артистов, треков и жанров",
+      "history": "История переносов",
+      "historyDesc": "Отслеживайте все операции"
+    },
+    "getStarted": "Начать",
+    "learnMore": "Узнать больше"
+  },
+  "landing": {
+    "heroTitle": "Переносите музыку",
+    "heroAccent": "без границ",
+    "heroSubtitle": "Мгновенно переносите плейлисты из Yandex Music в Spotify и анализируйте свои музыкальные привычки.",
+    "sectionTitle": "Всё, что вам нужно",
+    "howItWorks": "Как это работает",
+    "features": {
+      "smartTransfer": "Умный перенос",
+      "smartTransferDesc": "Импортируйте плейлисты мгновенно. Наш алгоритм находит точные совпадения треков в Spotify.",
+      "analytics": "Глубокая аналитика",
+      "analyticsDesc": "Узнайте больше о своих привычках прослушивания, любимых жанрах и артистах.",
+      "aiAssistant": "AI Ассистент",
+      "aiAssistantDesc": "Нужна помощь? Наш встроенный AI ассистент поможет с переносом и объяснит статистику."
+    },
+    "steps": {
+      "step1Title": "Вход",
+      "step1Desc": "Безопасно подключите свой аккаунт Spotify.",
+      "step2Title": "Вставьте ссылку",
+      "step2Desc": "Скопируйте ссылку на плейлист в Yandex Music.",
+      "step3Title": "Перенос",
+      "step3Desc": "Наблюдайте, как ваша музыка появляется в Spotify!"
+    }
+  },
+  "dashboard": {
+    "readyToManage": "Готовы управлять своей музыкой?",
+    "transferPlaylist": "Перенести плейлист",
+    "transferDesc": "Импортируйте плейлисты из Yandex Music в Spotify мгновенно.",
+    "startTransfer": "Начать перенос",
+    "yourStatistics": "Ваша статистика",
+    "statsDesc": "Исследуйте топ артистов, треков и предпочтения с подробными графиками.",
+    "viewStats": "Смотреть статистику",
+    "yourProfile": "Ваш профиль",
+    "profileDesc": "Управляйте настройками аккаунта и подключёнными сервисами.",
+    "manageProfile": "Управление профилем"
+  },
+  "statistics": {
+    "title": "Статистика",
+    "topArtists": "Топ артисты",
+    "topTracks": "Топ треки",
+    "topGenres": "Топ жанры",
+    "genres": "Жанры",
+    "transferHistory": "История переносов",
+    "timeRange": {
+      "short": "4 недели",
+      "medium": "6 месяцев",
+      "long": "Последний год"
+    },
+    "noData": "Нет данных",
+    "tracksTransferred": "треков перенесено",
+    "status": {
+      "completed": "Завершён",
+      "pending": "В процессе",
+      "failed": "Ошибка"
+    },
+    "loadingStats": "Загрузка статистики...",
+    "yourMusicStats": "Ваша музыкальная статистика",
+    "savedTracks": "Сохранённые треки",
+    "playlists": "Плейлисты",
+    "following": "Подписки",
+    "avgPopularity": "Популярность",
+    "overview": "Обзор",
+    "popularity": "популярность"
+  },
+  "profile": {
+    "title": "Профиль",
+    "editProfile": "Редактировать профиль",
+    "connectedServices": "Подключённые сервисы",
+    "connectSpotify": "Подключить Spotify",
+    "disconnectSpotify": "Отключить Spotify",
+    "subscription": "Подписка",
+    "currentPlan": "Текущий план",
+    "upgradeToPremium": "Перейти на Premium",
+    "settings": "Настройки",
+    "language": "Язык",
+    "theme": "Тема",
+    "notifications": "Уведомления",
+    "premium": "Premium",
+    "freeAccount": "Бесплатный аккаунт",
+    "accountInfo": "Информация об аккаунте",
+    "saveChanges": "Сохранить изменения",
+    "notSet": "Не указано",
+    "memberSince": "Участник с",
+    "unknown": "Неизвестно",
+    "connected": "Подключено",
+    "disconnect": "Отключить",
+    "notConnected": "Не подключено",
+    "notConnectedRequired": "Не подключено — требуется для переноса плейлистов",
+    "connect": "Подключить",
+    "appSettings": "Настройки приложения",
+    "subscriptionPlan": "Тарифный план",
+    "premiumPlan": "Премиум",
+    "freeTier": "Бесплатный",
+    "goPremium": "Стать Premium",
+    "darkMode": "Тёмная тема",
+    "enabled": "Включено"
+  },
+  "playlist": {
+    "addNew": "Добавить плейлист",
+    "yandexLink": "Ссылка на Yandex Music плейлист",
+    "spotifyLink": "Ссылка на Spotify плейлист",
+    "playlistName": "Название плейлиста",
+    "createNew": "Создать новый плейлист",
+    "addToExisting": "Добавить в существующий",
+    "transfer": "Перенести",
+    "transferring": "Перенос...",
+    "transferComplete": "Перенос завершён!",
+    "transferFailed": "Ошибка переноса",
+    "progress": "Прогресс: {{current}} / {{total}}",
+    "createNewTitle": "Создать новый плейлист в Spotify",
+    "addToExistingTitle": "Добавить песни в существующий плейлист Spotify",
+    "instructions": {
+      "title": "Как получить ссылку на плейлист Yandex Music:",
+      "step1": "Откройте Yandex Music в браузере",
+      "step2": "Перейдите к своему плейлисту",
+      "step3": "Скопируйте URL из адресной строки"
+    },
+    "placeholders": {
+      "playlistName": "Введите название плейлиста",
+      "yandexLink": "Введите ссылку на плейлист Yandex",
+      "spotifyLink": "Введите ссылку на существующий плейлист Spotify"
+    },
+    "buttons": {
+      "create": "Создать плейлист",
+      "addToExisting": "Добавить в существующий",
+      "supportedFormats": "Поддерживаемые форматы",
+      "openSpotify": "Открыть в Spotify",
+      "close": "Закрыть"
+    },
+    "overlay": {
+      "tracksTransferred": "Перенесено треков: {{current}} / {{total}}",
+      "processing": "Обработка треков...",
+      "successStats": "Перенесено треков: {{count}}"
+    },
+    "errors": {
+      "fillAllFields": "Пожалуйста, введите название плейлиста и ссылку на плейлист Yandex.",
+      "fillExistingFields": "Пожалуйста, введите обе ссылки: Yandex и существующий Spotify плейлист.",
+      "startFailed": "Ошибка при запуске переноса",
+      "genericFailed": "Ошибка при добавлении плейлиста.",
+      "existingFailed": "Ошибка при добавлении песен в существующий плейлист."
+    }
+  },
+  "chat": {
+    "title": "AI Ассистент",
+    "placeholder": "Напишите сообщение...",
+    "send": "Отправить",
+    "thinking": "Думаю...",
+    "welcomeMessage": "Привет! Я ваш музыкальный ассистент. Чем могу помочь?"
+  },
+  "premium": {
+    "title": "Premium",
+    "subtitle": "Разблокируйте все возможности",
+    "features": {
+      "unlimited": "Неограниченные переносы",
+      "priority": "Приоритетная обработка",
+      "noAds": "Без рекламы",
+      "support": "Приоритетная поддержка"
+    },
+    "price": "299 ₽/мес",
+    "subscribe": "Подписаться",
+    "alreadyPremium": "Вы уже Premium!"
+  },
+  "errors": {
+    "network": "Ошибка сети. Проверьте подключение.",
+    "unauthorized": "Сессия истекла. Войдите снова.",
+    "notFound": "Страница не найдена",
+    "serverError": "Ошибка сервера. Попробуйте позже.",
+    "invalidLink": "Неверная ссылка на плейлист"
+  },
+  "footer": {
+    "copyright": "© 2025 SOMA. Все права защищены.",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования"
+  }
+}
+
