@@ -1,0 +1,359 @@
+// ==========================================================================
+// SOMA - Component Styles
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// --------------------------------------------------------------------------
+// Buttons
+// --------------------------------------------------------------------------
+
+.btn {
+  @include button-base;
+}
+
+.btn-primary {
+  @include button-primary;
+}
+
+.btn-secondary {
+  @include button-secondary;
+}
+
+.btn-ghost {
+  @include button-ghost;
+}
+
+.btn-danger {
+  @include button-base;
+  background: transparent;
+  border: $border-width solid rgba($error, 0.5);
+  color: $error;
+  
+  &:hover:not(:disabled) {
+    background: rgba($error, 0.15);
+    border-color: $error;
+  }
+}
+
+.btn-icon {
+  @include button-base;
+  padding: $spacing-sm;
+  width: 44px;
+  height: 44px;
+  border-radius: $radius-full;
+  
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Form Elements
+// --------------------------------------------------------------------------
+
+.form-group {
+  @include flex-column;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+}
+
+.form-label {
+  @include label;
+}
+
+.form-input {
+  @include input;
+}
+
+.form-textarea {
+  @include input;
+  min-height: 120px;
+  resize: vertical;
+}
+
+// --------------------------------------------------------------------------
+// Cards
+// --------------------------------------------------------------------------
+
+.card {
+  @include card;
+}
+
+.card-interactive {
+  @include card-interactive;
+}
+
+.card-header {
+  @include flex-between;
+  margin-bottom: $spacing-md;
+  padding-bottom: $spacing-md;
+  border-bottom: $border-width solid $border-color;
+}
+
+.card-title {
+  @include heading($font-size-lg);
+}
+
+.card-body {
+  padding: $spacing-md 0;
+}
+
+// --------------------------------------------------------------------------
+// Lists
+// --------------------------------------------------------------------------
+
+.list {
+  @include flex-column;
+  gap: $spacing-md;
+  list-style: none;
+}
+
+.list-item {
+  @include flex-between;
+  padding: $spacing-md;
+  background: $gray-900;
+  border-radius: $radius-lg;
+  border: $border-width solid $border-color;
+  transition: all $transition-fast;
+  
+  &:hover {
+    background: $gray-800;
+    border-color: $border-color-hover;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Badges
+// --------------------------------------------------------------------------
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: $spacing-xs $spacing-md;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  border-radius: $radius-full;
+  background: $gray-800;
+  color: $gray-400;
+}
+
+.badge-success {
+  background: rgba($success, 0.15);
+  color: $success;
+}
+
+.badge-error {
+  background: rgba($error, 0.15);
+  color: $error;
+}
+
+.badge-warning {
+  background: rgba($warning, 0.15);
+  color: $warning;
+}
+
+// --------------------------------------------------------------------------
+// Avatar
+// --------------------------------------------------------------------------
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: $radius-full;
+  object-fit: cover;
+  border: 2px solid $spotify-green;
+}
+
+.avatar-lg {
+  width: 80px;
+  height: 80px;
+}
+
+.avatar-xl {
+  width: 120px;
+  height: 120px;
+  border-width: 4px;
+  box-shadow: $shadow-glow-green;
+}
+
+.avatar-placeholder {
+  @include flex-center;
+  width: 48px;
+  height: 48px;
+  border-radius: $radius-full;
+  background: $gradient-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $white;
+  text-transform: uppercase;
+}
+
+// --------------------------------------------------------------------------
+// Progress Bars
+// --------------------------------------------------------------------------
+
+.progress {
+  height: 8px;
+  background: $gray-800;
+  border-radius: $radius-sm;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: $gradient-primary;
+  border-radius: $radius-sm;
+  transition: width $transition-normal $easing-smooth;
+}
+
+// --------------------------------------------------------------------------
+// Tabs
+// --------------------------------------------------------------------------
+
+.tabs {
+  display: flex;
+  gap: $spacing-sm;
+  padding-bottom: $spacing-md;
+  border-bottom: $border-width solid $border-color;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: $spacing-md $spacing-lg;
+  border: none;
+  background: transparent;
+  color: $gray-300;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  border-radius: $radius-md;
+  transition: all $transition-fast;
+  
+  &:hover {
+    color: $white;
+    background: $gray-900;
+  }
+  
+  &.active {
+    color: $spotify-green;
+    background: rgba($spotify-green, 0.15);
+  }
+}
+
+// --------------------------------------------------------------------------
+// Modal
+// --------------------------------------------------------------------------
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba($black, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: $z-modal-backdrop;
+  @include flex-center;
+  @include fade-in(0.2s);
+}
+
+.modal {
+  @include card;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  z-index: $z-modal;
+  @include custom-scrollbar;
+  @include scale-in;
+}
+
+.modal-header {
+  @include flex-between;
+  margin-bottom: $spacing-md;
+}
+
+.modal-title {
+  @include heading($font-size-lg);
+}
+
+.modal-close {
+  @include button-ghost;
+  padding: $spacing-xs;
+}
+
+// --------------------------------------------------------------------------
+// Tooltip
+// --------------------------------------------------------------------------
+
+.tooltip {
+  position: relative;
+  
+  &::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    padding: $spacing-xs $spacing-sm;
+    background: $dark-700;
+    color: $white;
+    font-size: $font-size-xs;
+    border-radius: $radius-sm;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all $transition-fast;
+    z-index: $z-tooltip;
+  }
+  
+  &:hover::after {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Skeleton Loading
+// --------------------------------------------------------------------------
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    $gray-800 25%,
+    $gray-700 50%,
+    $gray-800 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+  border-radius: $radius-md;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-text {
+  @extend .skeleton;
+  height: 1em;
+  margin-bottom: $spacing-sm;
+}
+
+.skeleton-avatar {
+  @extend .skeleton;
+  width: 48px;
+  height: 48px;
+  border-radius: $radius-full;
+}
+
+.skeleton-card {
+  @extend .skeleton;
+  height: 200px;
+}
+
+

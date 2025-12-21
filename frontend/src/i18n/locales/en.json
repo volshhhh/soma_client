@@ -1,0 +1,257 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "close": "Close"
+  },
+  "nav": {
+    "welcome": "Welcome",
+    "home": "Home",
+    "statistics": "Statistics",
+    "profile": "Profile",
+    "addPlaylist": "Add Playlist",
+    "premium": "Premium",
+    "chat": "Chat",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Sign Up"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "username": "Username",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginWithSpotify": "Continue with Spotify",
+    "orDivider": "or",
+    "emailPlaceholder": "your@email.com",
+    "passwordPlaceholder": "Enter password",
+    "usernamePlaceholder": "Your nickname",
+    "loginButton": "Sign In",
+    "registerButton": "Sign Up",
+    "verifyEmail": "Verify your email",
+    "verifyEmailMessage": "We sent an email to {{email}}. Click the link to verify.",
+    "resendVerification": "Resend",
+    "emailVerified": "Email verified",
+    "invalidCredentials": "Invalid email or password"
+  },
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "signInToContinue": "Sign in to continue to Soma",
+    "continueWithEmail": "Continue with Email",
+    "backToOptions": "Back to all options",
+    "secureTransfer": "Secure Transfer",
+    "noPasswordStored": "No Password Stored",
+    "freeForever": "Free Forever"
+  },
+  "register": {
+    "createAccount": "Create Account",
+    "joinSoma": "Join Soma to start transferring your music",
+    "createPassword": "Create a password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "passwordsMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 6 characters"
+  },
+  "home": {
+    "welcome": "Welcome to SOMA",
+    "welcome_user": "Welcome",
+    "subtitle": "Transfer playlists between music services",
+    "features": {
+      "transfer": "Playlist Transfer",
+      "transferDesc": "Yandex Music → Spotify in minutes",
+      "stats": "Music Statistics",
+      "statsDesc": "Top artists, tracks and genres",
+      "history": "Transfer History",
+      "historyDesc": "Track all operations"
+    },
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "landing": {
+    "heroTitle": "Move Your Music",
+    "heroAccent": "Without Limits",
+    "heroSubtitle": "Seamlessly transfer playlists from Yandex Music to Spotify and visualize your listening habits in seconds.",
+    "sectionTitle": "Everything You Need",
+    "howItWorks": "How It Works",
+    "features": {
+      "smartTransfer": "Smart Transfer",
+      "smartTransferDesc": "Import playlists instantly. Our smart matching algorithm finds the exact tracks on Spotify.",
+      "analytics": "Deep Analytics",
+      "analyticsDesc": "Unlock insights about your listening habits, top genres, artists, and hidden patterns.",
+      "aiAssistant": "AI Assistant",
+      "aiAssistantDesc": "Need help? Our integrated AI assistant guides you through transfers and explains your stats."
+    },
+    "steps": {
+      "step1Title": "Login",
+      "step1Desc": "Connect your Spotify account securely.",
+      "step2Title": "Paste Link",
+      "step2Desc": "Copy your Yandex Music playlist URL.",
+      "step3Title": "Transfer",
+      "step3Desc": "Watch as your music appears on Spotify!"
+    }
+  },
+  "dashboard": {
+    "readyToManage": "Ready to manage your music journey?",
+    "transferPlaylist": "Transfer Playlist",
+    "transferDesc": "Import playlists from Yandex Music to your Spotify library instantly.",
+    "startTransfer": "Start Transfer",
+    "yourStatistics": "Your Statistics",
+    "statsDesc": "Explore your top artists, tracks, and listening habits with detailed charts.",
+    "viewStats": "View Stats",
+    "yourProfile": "Your Profile",
+    "profileDesc": "Manage your account settings and connected music services.",
+    "manageProfile": "Manage Profile"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "topArtists": "Top Artists",
+    "topTracks": "Top Tracks",
+    "topGenres": "Top Genres",
+    "genres": "Genres",
+    "transferHistory": "Transfer History",
+    "timeRange": {
+      "short": "Last 4 Weeks",
+      "medium": "Last 6 Months",
+      "long": "Last Year"
+    },
+    "noData": "No data",
+    "tracksTransferred": "tracks transferred",
+    "status": {
+      "completed": "Completed",
+      "pending": "In Progress",
+      "failed": "Failed"
+    },
+    "loadingStats": "Loading your music statistics...",
+    "yourMusicStats": "Your Music Statistics",
+    "savedTracks": "Saved Tracks",
+    "playlists": "Playlists",
+    "following": "Following",
+    "avgPopularity": "Avg Popularity",
+    "overview": "Overview",
+    "popularity": "popularity"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "connectedServices": "Connected Services",
+    "connectSpotify": "Connect Spotify",
+    "disconnectSpotify": "Disconnect Spotify",
+    "subscription": "Subscription",
+    "currentPlan": "Current Plan",
+    "upgradeToPremium": "Upgrade to Premium",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "premium": "Premium",
+    "freeAccount": "Free Account",
+    "accountInfo": "Account Information",
+    "saveChanges": "Save Changes",
+    "notSet": "Not set",
+    "memberSince": "Member Since",
+    "unknown": "Unknown",
+    "connected": "Connected",
+    "disconnect": "Disconnect",
+    "notConnected": "Not connected",
+    "notConnectedRequired": "Not connected - Required for playlist transfers",
+    "connect": "Connect",
+    "appSettings": "App Settings",
+    "subscriptionPlan": "Subscription Plan",
+    "premiumPlan": "Premium Plan",
+    "freeTier": "Free Tier",
+    "goPremium": "Go Premium",
+    "darkMode": "Dark Mode",
+    "enabled": "Enabled"
+  },
+  "playlist": {
+    "addNew": "Add Playlist",
+    "yandexLink": "Yandex Music playlist link",
+    "spotifyLink": "Spotify playlist link",
+    "playlistName": "Playlist name",
+    "createNew": "Create new playlist",
+    "addToExisting": "Add to existing",
+    "transfer": "Transfer",
+    "transferring": "Transferring...",
+    "transferComplete": "Transfer complete!",
+    "transferFailed": "Transfer failed",
+    "progress": "Progress: {{current}} / {{total}}",
+    "createNewTitle": "Create a New Spotify Playlist",
+    "addToExistingTitle": "Add Songs to Existing Spotify Playlist",
+    "instructions": {
+      "title": "How to get your Yandex Music playlist link:",
+      "step1": "Open Yandex Music in your browser",
+      "step2": "Navigate to your playlist",
+      "step3": "Copy the URL from your browser"
+    },
+    "placeholders": {
+      "playlistName": "Enter playlist name",
+      "yandexLink": "Enter Yandex playlist link",
+      "spotifyLink": "Enter existing Spotify playlist link"
+    },
+    "buttons": {
+      "create": "Create Playlist",
+      "addToExisting": "Add to Existing",
+      "supportedFormats": "Supported Formats",
+      "openSpotify": "Open in Spotify",
+      "close": "Close"
+    },
+    "overlay": {
+      "tracksTransferred": "{{current}} / {{total}} tracks transferred",
+      "processing": "Processing tracks...",
+      "successStats": "Transferred {{count}} tracks"
+    },
+    "errors": {
+      "fillAllFields": "Please enter both playlist name and Yandex playlist link.",
+      "fillExistingFields": "Please enter both Yandex and existing Spotify playlist links.",
+      "startFailed": "Error starting transfer",
+      "genericFailed": "Error adding playlist.",
+      "existingFailed": "Error adding songs to existing playlist."
+    }
+  },
+  "chat": {
+    "title": "AI Assistant",
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "welcomeMessage": "Hi! I'm your music assistant. How can I help?"
+  },
+  "premium": {
+    "title": "Premium",
+    "subtitle": "Unlock all features",
+    "features": {
+      "unlimited": "Unlimited transfers",
+      "priority": "Priority processing",
+      "noAds": "No ads",
+      "support": "Priority support"
+    },
+    "price": "$4.99/mo",
+    "subscribe": "Subscribe",
+    "alreadyPremium": "You're already Premium!"
+  },
+  "errors": {
+    "network": "Network error. Check your connection.",
+    "unauthorized": "Session expired. Please login again.",
+    "notFound": "Page not found",
+    "serverError": "Server error. Try again later.",
+    "invalidLink": "Invalid playlist link"
+  },
+  "footer": {
+    "copyright": "© 2025 SOMA. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
+
