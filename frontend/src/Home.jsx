@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLocation, useNavigate, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useAuth } from './AuthContext';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import ChatAssistant from './ChatAssistant';
@@ -13,8 +14,18 @@ function Home() {
   const location = useLocation();
   const navigate = useNavigate();
   const { t } = useTranslation();
+  const { user, setSpotifyUser } = useAuth();
   const searchParams = new URLSearchParams(location.search);
   const userId = searchParams.get('id');
+
+  // Handle Spotify OAuth callback - persist user to AuthContext
+  useEffect(() => {
+    if (userId && !user) {
+      // User arrived with ID in URL but no auth context - this is a Spotify OAuth callback
+      // Persist the Spotify user to AuthContext and localStorage
+      setSpotifyUser(userId);
+    }
+  }, [userId, user, setSpotifyUser]);
 
   useEffect(() => {
     if (!userId) {
