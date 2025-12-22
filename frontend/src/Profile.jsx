@@ -18,12 +18,20 @@ function Profile() {
   const location = useLocation();
   const navigate = useNavigate();
   const { t } = useTranslation();
-  const { user, updateSpotifyConnection } = useAuth();
+  const { user, updateSpotifyConnection, setSpotifyUser } = useAuth();
   const searchParams = new URLSearchParams(location.search);
   const urlUserId = searchParams.get('id');
   
   // Get userId from either URL or auth context
-  const userId = urlUserId || user?.userId;
+  const userId = urlUserId || user?.userId || user?.spotifyUserId;
+
+  // Handle Spotify OAuth callback - persist user to AuthContext if needed
+  useEffect(() => {
+    if (urlUserId && !user) {
+      // User arrived with ID in URL but no auth context - persist to AuthContext
+      setSpotifyUser(urlUserId);
+    }
+  }, [urlUserId, user, setSpotifyUser]);
 
   useEffect(() => {
     if (!userId) {

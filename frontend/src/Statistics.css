@@ -35,6 +35,105 @@
   to { transform: rotate(360deg); }
 }
 
+/* Connect Spotify Prompt */
+.connect-spotify-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 500px;
+}
+
+.connect-spotify-prompt .prompt-icon {
+  margin-bottom: 24px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+}
+
+.connect-spotify-prompt h2 {
+  color: var(--color-text-primary, #fff);
+  font-size: 1.75rem;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.connect-spotify-prompt > p {
+  color: var(--color-text-secondary, #b0b0b0);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 32px 0;
+  max-width: 450px;
+}
+
+.prompt-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-secondary, #b0b0b0);
+  font-size: 0.95rem;
+}
+
+.feature-item .feature-check {
+  color: #1DB954;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.connect-spotify-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #1DB954 0%, #1ed760 100%);
+  color: #000;
+  border: none;
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(29, 185, 84, 0.3);
+}
+
+.connect-spotify-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 30px rgba(29, 185, 84, 0.5);
+}
+
+.connect-spotify-btn:active {
+  transform: translateY(0);
+}
+
+.back-to-profile-link {
+  margin-top: 24px;
+  color: var(--color-text-secondary, #888);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.back-to-profile-link:hover {
+  color: var(--color-primary, #1DB954);
+  text-decoration: underline;
+}
+
 /* Header */
 .stats-header {
   display: flex;

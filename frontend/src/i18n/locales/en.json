@@ -141,7 +141,14 @@
     "following": "Following",
     "avgPopularity": "Avg Popularity",
     "overview": "Overview",
-    "popularity": "popularity"
+    "popularity": "popularity",
+    "connectSpotifyTitle": "Connect Spotify to View Statistics",
+    "connectSpotifyDesc": "To view your music statistics, top artists, tracks, and genres, you need to connect your Spotify account.",
+    "connectSpotifyBtn": "Connect Spotify",
+    "orGoToProfile": "Or go to your Profile to manage connections",
+    "feature1": "See your top artists and tracks",
+    "feature2": "Discover your favorite genres",
+    "feature3": "Track your listening history"
   },
   "profile": {
     "title": "Profile",
@@ -219,7 +226,14 @@
       "startFailed": "Error starting transfer",
       "genericFailed": "Error adding playlist.",
       "existingFailed": "Error adding songs to existing playlist."
-    }
+    },
+    "connectSpotifyTitle": "Connect Spotify to Transfer Playlists",
+    "connectSpotifyDesc": "To transfer playlists from Yandex Music to Spotify, you need to connect your Spotify account first.",
+    "connectSpotifyBtn": "Connect Spotify",
+    "orGoToProfile": "Or go to your Profile to manage connections",
+    "feature1": "Create new Spotify playlists",
+    "feature2": "Add to existing playlists",
+    "feature3": "Track transfer progress"
   },
   "chat": {
     "title": "AI Assistant",

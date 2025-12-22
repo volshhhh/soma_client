@@ -129,13 +129,18 @@ export function AuthProvider({ children }) {
 
   // Handle Spotify-only login (from OAuth callback)
   const setSpotifyUser = useCallback((spotifyUserId) => {
-    // For Spotify-only users, we just store the spotify ID
-    // They don't have JWT tokens
-    setUser({
+    // For Spotify-only users, we store the spotify ID in localStorage
+    // They don't have JWT tokens but we still persist their session
+    const spotifyUserData = {
       spotifyUserId,
       hasSpotifyConnected: true,
       isSpotifyOnlyUser: true
-    });
+    };
+    
+    // Persist to localStorage so the session survives page refreshes
+    localStorage.setItem('soma_user', JSON.stringify(spotifyUserData));
+    
+    setUser(spotifyUserData);
   }, []);
 
   const value = {
